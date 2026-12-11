@@ -16,8 +16,8 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0
       ep_plugin_helpers:
-        specifier: ^0.6.12
-        version: 0.6.12(supports-color@8.1.1)
+        specifier: ^0.6.13
+        version: 0.6.13(supports-color@8.1.1)
       lodash:
         specifier: ^4.18.1
         version: 4.18.1
@@ -319,8 +319,8 @@ packages:
     resolution: {integrity: sha512-LHE+8BuR7RYGDKvnrmcuSq3tDcKv9OFEXQt/HpbZhY7V6h0zlUXutnAD82GiFx9rdieCMjkvtcsPqBwgUl1Iiw==}
     engines: {node: '>= 0.4'}
 
-  array-includes@3.2.0:
-    resolution: {integrity: sha512-VXY5eFRarnXcYxwBjJzPmEhH55+rmP79/+ueDhi0F+TuqfHCItagIHqxeUZrmgrOPa31QTh9H85DjX3FfJ0FTg==}
+  array-includes@3.2.1:
+    resolution: {integrity: sha512-3/zQwkimM59S0dY6QQ+OUw+vrmarJifYz7gSXHY831R7WyWF7rJ4xvzuEL7cj2KEczv4vCtFQNZeThPDmAo02w==}
     engines: {node: '>= 0.4'}
 
   array.prototype.findlastindex@1.2.6:
@@ -466,8 +466,8 @@ packages:
     resolution: {integrity: sha512-Cpp3nuaI7ZdgEsvVP6zzk08uxrfGTSUnDwijv6PZfe8qHjcUYv5X9bJF71WTt5HwOeaeVandf9zACK4jcWroNw==}
     engines: {node: '>=10.13.0'}
 
-  ep_plugin_helpers@0.6.12:
-    resolution: {integrity: sha512-77SMrvo02VXm6gV0rZcF4dyCdLREdzRsKiqyQMoUp5LuAjhAjMvDZtZUizGHVGK4o1+j/jlpm88Jbd4rsEBNJQ==}
+  ep_plugin_helpers@0.6.13:
+    resolution: {integrity: sha512-KWj6aY5bY9Ycl0qHH3MFSzqGOqRPz7abMIAnNfU/QAiRVQL9tSCgMa7QmS+PcqHl2gipZisjSfQ0s5nm8QplTQ==}
     engines: {node: '>=22.0.0'}
 
   es-abstract-get@1.0.0:
@@ -955,8 +955,8 @@ packages:
     resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
     hasBin: true
 
-  js-yaml@5.5.1:
-    resolution: {integrity: sha512-yGfcrUmqLe9gF2XWYmoS05HHltnn8w+OW/F7EYBUXXTnqTRjOcliEcSQ/K4joI5ioKhwkAemxHAnxMNuwT5JLg==}
+  js-yaml@5.6.0:
+    resolution: {integrity: sha512-fF1WnlbTX3gxmLf3gjj8qXnXFVMA1E7UcYQeUhI+FwyvAVE5kxaGqJWBIqBVyyxItIGfo3wU3xRzBJxR6iSG1g==}
     hasBin: true
 
   json-buffer@3.0.1:
@@ -999,8 +999,8 @@ packages:
     resolution: {integrity: sha512-1somDdy9sChrr9/f4UlzhdaGfDR2c/SaD2a4T7qEkG4jTS57/B3qmnjLYePwQ8cqWnUHZI0iAKxMBpCZICiZ2g==}
     engines: {node: '>=8.0'}
 
-  lru-cache@11.5.4:
-    resolution: {integrity: sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==}
+  lru-cache@11.6.0:
+    resolution: {integrity: sha512-YkzBl7mf6lJnQyG73hQg/cP4ScPVne3glI5MWlBRdHawpugolNHSQE6hQQ98JhSLldiMpC0JC38DUgZsKqXrDQ==}
     engines: {node: 20 || >=22}
 
   math-intrinsics@1.1.0:
@@ -1665,7 +1665,7 @@ snapshots:
       call-bound: 1.0.4
       is-array-buffer: 3.0.5
 
-  array-includes@3.2.0:
+  array-includes@3.2.1:
     dependencies:
       call-bind: 1.0.9
       call-bound: 1.0.4
@@ -1838,7 +1838,7 @@ snapshots:
       graceful-fs: 4.2.12
       tapable: 2.3.6
 
-  ep_plugin_helpers@0.6.12(supports-color@8.1.1):
+  ep_plugin_helpers@0.6.13(supports-color@8.1.1):
     dependencies:
       log4js: 6.9.1(supports-color@8.1.1)
     transitivePeerDependencies:
@@ -2017,7 +2017,7 @@ snapshots:
   eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.75.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-import-resolver-typescript@3.9.1)(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       '@rtsao/scc': 1.1.0
-      array-includes: 3.2.0
+      array-includes: 3.2.1
       array.prototype.findlastindex: 1.2.6
       array.prototype.flat: 1.3.3
       array.prototype.flatmap: 1.3.3
@@ -2448,7 +2448,7 @@ snapshots:
     dependencies:
       argparse: 2.0.1
 
-  js-yaml@5.5.1:
+  js-yaml@5.6.0:
     dependencies:
       argparse: 3.0.4
 
@@ -2495,7 +2495,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  lru-cache@11.5.4: {}
+  lru-cache@11.6.0: {}
 
   math-intrinsics@1.1.0: {}
 
@@ -2526,7 +2526,7 @@ snapshots:
       glob: 13.0.7
       is-path-inside: 4.0.0
       is-unicode-supported: 0.1.0
-      js-yaml: 5.5.1
+      js-yaml: 5.6.0
       minimatch: 10.2.6
       ms: 2.1.3
       picocolors: 1.1.1
@@ -2630,7 +2630,7 @@ snapshots:
 
   path-scurry@2.0.2:
     dependencies:
-      lru-cache: 11.5.4
+      lru-cache: 11.6.0
       minipass: 7.1.3
 
   picocolors@1.1.1: {}
