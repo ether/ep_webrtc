@@ -1,0 +1,21 @@
+{
+	"@metadata": {
+		"authors": [
+			"सरोज कुमार ढकाल"
+		]
+	},
+	"ep_webrtc_settings_enablertc": "अडियो/भिडियो कुराकानी सक्षम पार्नुहोस्",
+	"ep_webrtc_error_ssl": "WebRTC प्रयोग गर्न TLS (https) आवश्यक छ।",
+	"ep_webrtc_error_permission_cam": "तपाईँको क्यामेरा पहुँच गर्न अनुमति प्राप्त गर्न असफल भयो ।",
+	"ep_webrtc_error_permission_mic": "तपाईँको माइक्रोफोन पहुँच गर्न अनुमति प्राप्त गर्न असफल भयो ।",
+	"ep_webrtc_error_permission_cammic": "तपाईँको क्यामेरा र माइक्रोफोन पहुँच गर्न अनुमति प्राप्त गर्न असफल भयो ।",
+	"ep_webrtc_error_permission_screen": "तपाईँको पर्दा पहुँच गर्न अनुमति प्राप्त गर्न असफल भयो ।",
+	"ep_webrtc_error_notFound_cam": "तपाईँको क्यामेरा पहुँच गर्न असफल भयो ।",
+	"ep_webrtc_error_notFound_mic": "तपाईँको माइक्रोफोन पहुँच गर्न असफल भयो ।",
+	"ep_webrtc_error_notFound_cammic": "तपाईँको क्यामेरा र माइक्रोफोन पहुँच गर्न असफल भयो ।",
+	"ep_webrtc_error_notFound_screen": "तपाईँको पर्दा पहुँच गर्न असफल भयो ।",
+	"ep_webrtc_error_notReadable": "माफ गर्नुहोस्, तपाईँको क्यामेरा र/वा माइक्रोफोनमा पहुँच रोक्ने हार्डवेयर त्रुटि देखा पर्यो:",
+	"ep_webrtc_error_otherCantAccess": "माफ गर्नुहोस्, ब्राउजरसँग तपाईँको क्यामेरा र/वा माइक्रोफोनमा पहुँच छैन । कृपया तपाईँको ब्राउजरको सेटिङमा अनुमति जाँच गर्नुहोस् । यो सम्भवतः हार्डवेयर त्रुटि होइन:",
+	"ep_webrtc_settings_audioenabledonstart": "सुरुआतमा अडियो अन गर्नुहोस्",
+	"ep_webrtc_settings_videoenabledonstart": "भिडियो सुरुआतमा खोल्नुहोस्"
+}
