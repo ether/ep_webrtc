@@ -16,8 +16,8 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0
       ep_plugin_helpers:
-        specifier: ^0.6.13
-        version: 0.6.13(supports-color@8.1.1)
+        specifier: ^0.6.14
+        version: 0.6.14(supports-color@8.1.1)
       lodash:
         specifier: ^4.18.1
         version: 4.18.1
@@ -481,8 +481,8 @@ packages:
     resolution: {integrity: sha512-2NjfiEb9rnQdwYRribMsOKy+XV7pCs4tMw3Irqmdfw6re4dHxGdTkrbdXH54kdkOy2SOPN191ORPDpWN4K9zQQ==}
     engines: {node: '>=10.13.0'}
 
-  ep_plugin_helpers@0.6.13:
-    resolution: {integrity: sha512-KWj6aY5bY9Ycl0qHH3MFSzqGOqRPz7abMIAnNfU/QAiRVQL9tSCgMa7QmS+PcqHl2gipZisjSfQ0s5nm8QplTQ==}
+  ep_plugin_helpers@0.6.14:
+    resolution: {integrity: sha512-sgSk4GS0DU1pDSVkd9GxlHcrozEuxYhQKDVvFM2q3KoNeHR7iUeg60HnzVYAJT0zZoP2oH1wtDiC1Hx+vwjJxA==}
     engines: {node: '>=22.0.0'}
 
   es-abstract-get@1.0.0:
@@ -1026,8 +1026,8 @@ packages:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
 
-  minimatch@11.0.30:
-    resolution: {integrity: sha512-7jF/p7FDA/FuNluiP75H1ZBHTpJLQNAVOv4GLorK2Dua+jONERuMawbEJ3Za5UHmK4RxIe4Nth/44zpMQDD+uw==}
+  minimatch@11.0.31:
+    resolution: {integrity: sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -1580,7 +1580,7 @@ snapshots:
       '@typescript-eslint/types': 8.79.0
       '@typescript-eslint/visitor-keys': 8.79.0
       debug: 4.4.3(supports-color@8.1.1)
-      minimatch: 11.0.30
+      minimatch: 11.0.31
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.1(typescript@6.0.3)
@@ -1857,7 +1857,7 @@ snapshots:
       graceful-fs: 4.2.12
       tapable: 2.3.6
 
-  ep_plugin_helpers@0.6.13(supports-color@8.1.1):
+  ep_plugin_helpers@0.6.14(supports-color@8.1.1):
     dependencies:
       log4js: 6.9.1(supports-color@8.1.1)
     transitivePeerDependencies:
@@ -2526,7 +2526,7 @@ snapshots:
     dependencies:
       brace-expansion: 5.1.6
 
-  minimatch@11.0.30:
+  minimatch@11.0.31:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.14
       brace-expansion: 5.1.6
