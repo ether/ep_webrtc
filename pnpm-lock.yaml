@@ -16,8 +16,8 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0
       ep_plugin_helpers:
-        specifier: ^0.6.14
-        version: 0.6.14(supports-color@8.1.1)
+        specifier: ^0.6.15
+        version: 0.6.15(supports-color@8.1.1)
       lodash:
         specifier: ^4.18.1
         version: 4.18.1
@@ -481,8 +481,8 @@ packages:
     resolution: {integrity: sha512-2NjfiEb9rnQdwYRribMsOKy+XV7pCs4tMw3Irqmdfw6re4dHxGdTkrbdXH54kdkOy2SOPN191ORPDpWN4K9zQQ==}
     engines: {node: '>=10.13.0'}
 
-  ep_plugin_helpers@0.6.14:
-    resolution: {integrity: sha512-sgSk4GS0DU1pDSVkd9GxlHcrozEuxYhQKDVvFM2q3KoNeHR7iUeg60HnzVYAJT0zZoP2oH1wtDiC1Hx+vwjJxA==}
+  ep_plugin_helpers@0.6.15:
+    resolution: {integrity: sha512-WUU3Mb8Btdv2KbpPC/e2GvJ0715LTYTJlX2wOx1l4NIV8TY+aYHec649nKfuohVrKo7LgqIBfAlLnT7+iu7Eqw==}
     engines: {node: '>=22.0.0'}
 
   es-abstract-get@1.0.0:
@@ -1857,7 +1857,7 @@ snapshots:
       graceful-fs: 4.2.12
       tapable: 2.3.6
 
-  ep_plugin_helpers@0.6.14(supports-color@8.1.1):
+  ep_plugin_helpers@0.6.15(supports-color@8.1.1):
     dependencies:
       log4js: 6.9.1(supports-color@8.1.1)
     transitivePeerDependencies:
