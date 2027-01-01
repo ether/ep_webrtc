@@ -18,7 +18,8 @@ const _ = require('lodash');
 const {Buffer} = require('buffer');
 const crypto = require('crypto');
 const {template, logger: createLogger} = require('ep_plugin_helpers');
-const sessioninfos = require('ep_etherpad-lite/node/handler/PadMessageHandler').sessioninfos;
+const padMessageHandler = require('ep_etherpad-lite/node/handler/PadMessageHandler');
+const {sessioninfos} = padMessageHandler;
 const stats = require('ep_etherpad-lite/node/stats');
 const util = require('util');
 
@@ -62,17 +63,20 @@ const addContextToError = (err, pfx) => {
   return err;
 };
 
-// Copied from:
-// https://github.com/ether/etherpad-lite/blob/f95b09e0b6752a0d226d58d8b246831164dc9533/src/node/handler/PadMessageHandler.js#L1411-L1420
-const _getRoomSockets = (padID) => {
+// Name of the socket.io room that holds a pad's sockets. Newer Etherpad cores prefix pad rooms and
+// export padRoom(); older ones use the bare pad id.
+const padRoom = (padId) => (typeof padMessageHandler.padRoom === 'function'
+  ? padMessageHandler.padRoom(padId) : padId);
+
+// Sockets that have joined a pad. Newer cores export getPadSockets(); on older ones, replicate what
+// core's _getRoomSockets() does.
+const getPadSockets = (padId) => {
+  if (typeof padMessageHandler.getPadSockets === 'function') {
+    return padMessageHandler.getPadSockets(padId);
+  }
   const ns = socketio.sockets; // Default namespace.
-  // We could call adapter.clients(), but that method is unnecessarily asynchronous. Replicate what
-  // it does here, but synchronously to avoid a race condition. This code will have to change when
-  // we update to socket.io v3.
-  const room = ns.adapter.rooms?.get(padID);
-
+  const room = ns.adapter.rooms?.get(padRoom(padId));
   if (!room) return [];
-
   return Array.from(room)
       .map((socketId) => ns.sockets.get(socketId))
       .filter((socket) => socket);
@@ -99,9 +103,9 @@ const handleRTCMessage = (socket, payload) => {
     },
   };
   if (payload.to == null) {
-    socket.to(padId).emit('message', msg);
+    socket.to(padRoom(padId)).emit('message', msg);
   } else {
-    for (const socket of _getRoomSockets(padId)) {
+    for (const socket of getPadSockets(padId)) {
       const session = sessioninfos[socket.id];
       if (session && session.author === payload.to) {
         socket.emit('message', msg);
